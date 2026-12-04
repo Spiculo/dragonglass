@@ -15,4 +15,4 @@ crate-type = ["cdylib", "staticlib", "lib"]
 dragonglass-core.workspace = true
 thiserror.workspace = true
 chrono = "0.4"
-uniffi = "0.32"
+uniffi = "0.33"
