@@ -24,8 +24,8 @@ image = { version = "0.25.1", default-features = false, features = [
     "png",
     "webp",
 ] }
-notify = "8.2"
-smallvec = "1"
+notify = "9.0"
+smallvec = "2"
 smol = "2"
 
 # macOS: compile the Metal shaders at startup instead of at build time. The build-time
